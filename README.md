@@ -1,6 +1,6 @@
 # Grundform
 
-Bauhaus-derived design tokens and guide for mobile apps, with light and dark themes.
+Bauhaus-derived design tokens and rules for small tools built with coding agents, with light and dark themes.
 
 **Site:** https://grundform.pages.dev — the living style guide, with `dist/` and `DESIGN.md` served alongside.
 

@@ -1,7 +1,7 @@
 {
   "name": "grundform",
   "version": "0.2.0",
-  "description": "Bauhaus-derived design tokens and guide for mobile apps, with light and dark themes.",
+  "description": "Bauhaus-derived design tokens and rules for small tools built with coding agents, with light and dark themes.",
   "license": "MIT",
   "author": "Sven Laqua",
   "repository": "github:sven-laqua/grundform",
