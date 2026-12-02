@@ -7,10 +7,13 @@ const site = new URL('_site/', root);
 rmSync(site, { recursive: true, force: true });
 mkdirSync(site, { recursive: true });
 cpSync(new URL('docs/', root), site, { recursive: true });
-// docs/index.html references ../dist/ so it renders straight from a repo checkout;
-// on the site the guide sits at / with dist/ beside it, so rewrite the prefix.
+// docs/index.html links ../dist/, ../tokens/tokens.json and ../DESIGN.md so it renders straight
+// from a repo checkout; on the site the guide sits at / with those files beside it.
 const guide = new URL('index.html', site);
-writeFileSync(guide, readFileSync(guide, 'utf8').replaceAll('"../dist/', '"dist/'));
+writeFileSync(guide, readFileSync(guide, 'utf8')
+  .replaceAll('"../dist/', '"dist/')
+  .replaceAll('"../tokens/tokens.json"', '"tokens.json"')
+  .replaceAll('"../DESIGN.md"', '"DESIGN.md"'));
 cpSync(new URL('dist/', root), new URL('dist/', site), { recursive: true });
 for (const f of ['DESIGN.md', 'README.md', 'LICENSE']) copyFileSync(new URL(f, root), new URL(f, site));
 copyFileSync(new URL('tokens/tokens.json', root), new URL('tokens.json', site));
