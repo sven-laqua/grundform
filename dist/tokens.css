@@ -11,6 +11,66 @@
   --core-orange: #F04E23;
   --core-cyan: #1FB6E0;
   --core-green: #2E7D4F;
+  --red-1: #2E110F;
+  --red-2: #541816;
+  --red-3: #7F201F;
+  --red-4: #A82123;
+  --red-5: #D21D27;
+  --red-6: #E35851;
+  --red-7: #EB7B72;
+  --red-8: #F29D94;
+  --red-9: #F9BFB9;
+  --red-10: #FCE0DC;
+  --blue-1: #0A1A2F;
+  --blue-2: #102D54;
+  --blue-3: #17437D;
+  --blue-4: #1956A4;
+  --blue-5: #3A6CB1;
+  --blue-6: #5D88C4;
+  --blue-7: #799ED1;
+  --blue-8: #98B5DF;
+  --blue-9: #B9CFEE;
+  --blue-10: #D9E7FC;
+  --yellow-1: #241700;
+  --yellow-2: #3C2A00;
+  --yellow-3: #593F00;
+  --yellow-4: #725100;
+  --yellow-5: #8B6500;
+  --yellow-6: #AE7E00;
+  --yellow-7: #C89200;
+  --yellow-8: #E6A900;
+  --yellow-9: #EEC882;
+  --yellow-10: #F1E5CF;
+  --neutral-1: #1D1912;
+  --neutral-2: #312C25;
+  --neutral-3: #47433B;
+  --neutral-4: #5B564E;
+  --neutral-5: #706B62;
+  --neutral-6: #8B867D;
+  --neutral-7: #A09B92;
+  --neutral-8: #B8B3A9;
+  --neutral-9: #D2CCC3;
+  --neutral-10: #EBE5DC;
+  --green-1: #001E15;
+  --green-2: #003427;
+  --green-3: #004D3B;
+  --green-4: #00634C;
+  --green-5: #007A5F;
+  --green-6: #009977;
+  --green-7: #42AD8D;
+  --green-8: #77C2A8;
+  --green-9: #A6D8C5;
+  --green-10: #D1ECE2;
+  --purple-1: #23132A;
+  --purple-2: #3B2445;
+  --purple-3: #563764;
+  --purple-4: #6F4780;
+  --purple-5: #89589E;
+  --purple-6: #AA70C3;
+  --purple-7: #B98ACE;
+  --purple-8: #CAA6DB;
+  --purple-9: #DEC4EA;
+  --purple-10: #F0E1F6;
   --bg: #F3EFE7;
   --surface: #FFFFFF;
   --surface-2: #E9E4DA;
@@ -30,6 +90,11 @@
   --danger: #D8262C;
   --on-danger: #FFFFFF;
   --focus: #F2B20A;
+  --chart-1: #1956A4;
+  --chart-2: #D21D27;
+  --chart-3: #000000;
+  --chart-4: #009977;
+  --chart-5: #AA70C3;
   --font: Jost, Futura, 'Century Gothic', Avenir, 'Helvetica Neue', sans-serif;
   --s1: 4px;
   --s2: 8px;
@@ -77,6 +142,11 @@
   --danger: #E8434A;
   --on-danger: #000000;
   --focus: #F2B20A;
+  --chart-1: #98B5DF;
+  --chart-2: #E35851;
+  --chart-3: #F3EFE7;
+  --chart-4: #009977;
+  --chart-5: #AA70C3;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -99,6 +169,11 @@
   --danger: #E8434A;
   --on-danger: #000000;
   --focus: #F2B20A;
+  --chart-1: #98B5DF;
+  --chart-2: #E35851;
+  --chart-3: #F3EFE7;
+  --chart-4: #009977;
+  --chart-5: #AA70C3;
   }
 }
 .theme-light {
@@ -121,4 +196,9 @@
   --danger: #D8262C;
   --on-danger: #FFFFFF;
   --focus: #F2B20A;
+  --chart-1: #1956A4;
+  --chart-2: #D21D27;
+  --chart-3: #000000;
+  --chart-4: #009977;
+  --chart-5: #AA70C3;
 }
